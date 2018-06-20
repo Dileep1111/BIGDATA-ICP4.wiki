@@ -44,7 +44,7 @@ d.HBase surgery tools
 
 ![TABLE MANAGEMENT COMMANDS on STUDENT COURSE](https://raw.githubusercontent.com/Dileep1111/BIGDATA-ICP4/master/Source/screenShots/General%20Hbase%20shell%20commands/studentCourse%20generalcommnd.png)
 
-![TABLE MANAGEMENT COMMANDS(ii)  LOCATIONS](https://raw.githubusercontent.com/Dileep1111/BIGDATA-ICP4/master/Source/screenShots/Table
+![TABLE MANAGEMENT (II) ON LOCATIONS](https://raw.githubusercontent.com/Dileep1111/BIGDATA-ICP4/master/Source/screenShots/Tables%20Management/Locations%20alter.png)
 
 ![GENERAL HABASE COMMANDS (III) LOCATIONS](https://raw.githubusercontent.com/Dileep1111/BIGDATA-ICP4/master/Source/screenShots/Tables%20Management/Locations%20alter.png)s%20Management/Locations%20Exists.png)
 
